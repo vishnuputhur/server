@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T05:39:05.107Z",
+  "updatedAt": "2026-12-30T05:39:30.774Z",
   "items": [
     {
       "ship": "MPV-(SH-29-to-36)",
@@ -40,6 +40,14 @@
       "path": "models/S38-39/4-p-s/unit-4.vts",
       "size": 4364188,
       "updatedAt": "2026-12-30T05:39:05.107Z"
+    },
+    {
+      "ship": "S38-39",
+      "unit": "CB-08",
+      "name": "cb08.vts",
+      "path": "models/S38-39/CB-08/cb08.vts",
+      "size": 851572,
+      "updatedAt": "2026-12-30T05:39:30.774Z"
     },
     {
       "ship": "S38-39",
