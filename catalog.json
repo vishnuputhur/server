@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T05:39:30.774Z",
+  "updatedAt": "2026-12-30T05:40:06.292Z",
   "items": [
     {
       "ship": "MPV-(SH-29-to-36)",
@@ -56,6 +56,14 @@
       "path": "models/S38-39/DB07/db07.vts",
       "size": 3066484,
       "updatedAt": "2026-12-30T05:31:37.653Z"
+    },
+    {
+      "ship": "S38-39",
+      "unit": "FU-12P",
+      "name": "fu12p.vts",
+      "path": "models/S38-39/FU-12P/fu12p.vts",
+      "size": 4192848,
+      "updatedAt": "2026-12-30T05:40:06.291Z"
     }
   ]
 }
