@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T05:43:26.927Z",
+  "updatedAt": "2026-12-30T05:44:38.130Z",
   "items": [
     {
       "ship": "MPV-(SH-29-to-36)",
@@ -24,14 +24,6 @@
       "path": "models/MPV-(SH-29-to-36)/FL10/29fl1025082023.vts",
       "size": 1323516,
       "updatedAt": "2026-12-30T04:38:23.069Z"
-    },
-    {
-      "ship": "S38-39",
-      "unit": "4-p-s",
-      "name": "unit-4.vts",
-      "path": "models/S38-39/4-p-s/unit-4.vts",
-      "size": 4364188,
-      "updatedAt": "2026-12-30T05:39:05.107Z"
     },
     {
       "ship": "S38-39",
